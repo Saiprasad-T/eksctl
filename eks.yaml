@@ -8,7 +8,8 @@ metadata:
   region: us-east-1
 
 managedNodeGroups:
-- name: spot
-  instanceTypes: ["t3.small"]
-  spot: true
-  desiredCapacity: 4
+  - name: spot
+    instanceTypes:
+      - t3.small
+    spot: true
+    desiredCapacity: 3
